@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Review Board</title>
+    <link rel="stylesheet" href="greenhood.css" />
+</head>
+<body>
+
+    <header class="header">
+        <h1>User Reviews</h1>
+        <button id="toggleDarkMode" class="dark-mode-btn">Toggle Dark Mode</button>
+    </header>
+
+    <section class="review-section">
+        <div class="input-box">
+            <input id="username" class="text-input" placeholder="Enter your name..." />
+            <textarea id="reviewInput" class="text-area" placeholder="Write your review..."></textarea>
+
+            <select id="rating" class="rating-select">
+                <option value="" disabled selected>Rating</option>
+                <option value="⭐">⭐</option>
+                <option value="⭐⭐">⭐⭐</option>
+                <option value="⭐⭐⭐">⭐⭐⭐</option>
+                <option value="⭐⭐⭐⭐">⭐⭐⭐⭐</option>
+                <option value="⭐⭐⭐⭐⭐">⭐⭐⭐⭐⭐</option>
+            </select>
+
+            <button id="addReviewBtn" class="submit-btn">Post Review</button>
+        </div>
+
+        <div id="reviewsContainer" class="reviews-container"></div>
+    </section>
+
+    <script src="reviewHandler.js"></script>
+</body>
+</html>
+
+
+
